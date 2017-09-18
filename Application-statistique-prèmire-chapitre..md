@@ -1,1 +1,1 @@
-Aujourd'hui je viens vers vous afin de vous montrez l’utiliser des mes moindre carré dans la prise de décision.
+Aujourd'hui je viens vers vous afin de vous montrez comment utiliser l'application de la méthode  mes moindre carré dans la prise de décision.
